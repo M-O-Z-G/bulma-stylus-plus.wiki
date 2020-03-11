@@ -6,6 +6,17 @@
 | `$columns-max`                            | Integer | `12` |             |
 | `$plus`                                   | Object |      |             |
 | `$silent`                                 | Object |      |             |
+| `$buttons-colors` | Object |`$colors` | |
+| `$file-colors` | Object | `$colors` | |
+| `$help-colors` | Object | `$colors` | |
+| `$helpers-colors` | Object | `$colors` | |
+| `$hero-colors` | Object | `$colors` | |
+| `$input-textarea-colors` | Object | `$colors` | |
+| `$navbar-colors` | Object | `$colors` | |
+| `$progress-colors` | Object | `$colors` | |
+| `$select-colors` | Object | `$colors` | |
+| `$table-colors` | Object | `$colors` | |
+| `$tags-colors` | Object | `$colors` | |
 | `$prefix` | String | `''` | |
 | `is-selector` | String | `'.'+$prefix+'is-'` | |
 | `is-modifier` | String | `'.'+$prefix+'is-'` | |
