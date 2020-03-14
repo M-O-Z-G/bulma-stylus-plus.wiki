@@ -1,13 +1,18 @@
+***Next variables are unique for Bulma Stylus Plus.***
+
+---
+
 | Variable                                 |  Type   | Default                                      | Description                                                  |
 | ---------------------------------------- | :-----: | -------------------------------------------- | ------------------------------------------------------------ |
 | `$font-path`                             | String  | `'/assets/fonts/'`                           |                                                              |
-| `$fonts`                                 | Object  | `null`                                       | The list of external fonts that will be loaded at the beginning of the resulted CSS file. |
+| `$fonts`                                 | Object  | `null`                                       | The list of external fonts that will be loaded.              |
 | `$conversion-ratios`                     | Object  |                                              |                                                              |
 | `$image-ratios`                          | Object  |                                              |                                                              |
 | `$column-ratios`                         | Object  |                                              |                                                              |
 | `$columns-max`                           | Integer | `12`                                         |                                                              |
 | `$plus`                                  | Object  |                                              | Enable/Disable Bulma Stylus Plus features.                   |
-| `$silent`                                | Object  |                                              | Enable/Disable some default components, elements, helpers, reset, and partial default features. |
+| `$silent`                                | Object  | `null`                                       | Enable/Disable some default components, elements, helpers, reset, and partial default features. All values are `false` by default. |
+| `$silent-mode`                           | Boolean | `false`                                      | If `true`, any rules will not be rendered in the resulted CSS file by default, regardless their values in `$slient` array. |
 | `$buttons-colors`                        | Object  | `$colors`                                    |                                                              |
 | `$file-colors`                           | Object  | `$colors`                                    |                                                              |
 | `$help-colors`                           | Object  | `$colors`                                    |                                                              |

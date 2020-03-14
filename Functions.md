@@ -1,3 +1,7 @@
+Bulma Stylus Plus provide various new functions, and here're exapmle of usage some of them that could be reused.
+
+---
+
 ### `listReverse`
 
 Reverse a list.
