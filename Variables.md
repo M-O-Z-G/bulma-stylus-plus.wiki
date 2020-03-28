@@ -4,6 +4,7 @@
 
 | Variable                                 |  Type   | Default                                      | Description                                                  |
 | ---------------------------------------- | :-----: | -------------------------------------------- | ------------------------------------------------------------ |
+| `$charset`                               | String  | `"utf-8"`                                    | If NOT String or `""` then `@charset` is _silent_.           |
 | `$font-path`                             | String  | `'/assets/fonts/'`                           |                                                              |
 | `$fonts`                                 | Object  | `null`                                       | The list of external fonts that will be loaded.              |
 | `$conversion-ratios`                     | Object  |                                              |                                                              |
@@ -11,7 +12,7 @@
 | `$column-ratios`                         | Object  |                                              |                                                              |
 | `$columns-max`                           | Integer | `12`                                         |                                                              |
 | `$plus`                                  | Object  |                                              | Enable/Disable Bulma Stylus Plus features.                   |
-| `$silent`                                | Object  | `null`                                       | Enable/Disable some default components, elements, helpers, reset, and partial default features. All values are `false` by default. |
+| `$silent`                                | Object  | `null`                                       | Enable/Disable rendering of default components, elements, helpers, reset, partial default and/or Bulma Stylus Plus features. _If `null`, this variable will be autofilled with default values, user could override any item of the hash array in any order._ |
 | `$silent-mode`                           | Boolean | `false`                                      | If `true`, any rules will not be rendered in the resulted CSS file by default, regardless their values in `$slient` array. |
 | `$buttons-colors`                        | Object  | `$colors`                                    |                                                              |
 | `$file-colors`                           | Object  | `$colors`                                    |                                                              |
@@ -24,7 +25,9 @@
 | `$select-colors`                         | Object  | `$colors`                                    |                                                              |
 | `$table-colors`                          | Object  | `$colors`                                    |                                                              |
 | `$tags-colors`                           | Object  | `$colors`                                    |                                                              |
-| `$prefix`                                | String  | `''`                                         |                                                              |
+| `$prefix`                                | String  | `'bulma-'`                                   |                                                              |
+| `$prefix-vars`                           | String  | `$prefix`                                    | This variable copy behavior of `$prefix` from original Bulma.io 0.8.1 |
+| `$prefixed-selectors`                    | Boolean | `false`                                      | If `false` then `$prefix` is `''` for everything, but _CSS variables_. |
 | `is-selector`                            | String  | `'.'+$prefix+'is-'`                          |                                                              |
 | `is-modifier`                            | String  | `'.'+$prefix+'is-'`                          |                                                              |
 | `are-selector`                           | String  | `'.'+$prefix+'are-'`                         |                                                              |
@@ -226,6 +229,7 @@
 | `box-link-selector`                      | String  | `$box-selector`                              |                                                              |
 | `button-selector`                        | String  | `'.'+$prefix+'button'`                       |                                                              |
 | `buttons-selector`                       | String  | `$button-selector+'s'`                       |                                                              |
+| `banner-selector`                        | String  | `'.'+$prefix+'banner'`                       |                                                              |
 | `container-selector`                     | String  | `'.'+$prefix+'container'`                    |                                                              |
 | `content-selector`                       | String  | `'.'+$prefix+'content'`                      |                                                              |
 | `icon-selector`                          | String  | `'.'+$prefix+'icon'`                         |                                                              |
