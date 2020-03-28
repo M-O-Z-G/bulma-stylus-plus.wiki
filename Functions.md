@@ -1,4 +1,4 @@
-Bulma Stylus Plus provide various new functions, and here're exapmle of usage some of them that could be reused.
+Bulma Stylus Plus provide various new functions, and here're exapmles of usage.
 
 ---
 
@@ -36,7 +36,7 @@ Converts units dependently on `$body-size` and `$body-font-size`.
 
 #### Signature
 
-`convertUnit(value, $unit2[, $type]`
+`convertUnit($value, $unit2[, $type])`
 
 - `$value`: integer unit.
 - `$unit2`: string. Any supported unit name or `''` = unitless, calculating as `em`.
