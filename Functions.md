@@ -13,18 +13,18 @@ Reverse a list.
 - `list`: list array.
 
 <details>
-<summary><b>Example:</b></summary>
+	<summary><b>Example:</b></summary>
 
-```stylus
-$list= ('apple' 18 'orange' 'cherry' 100%)
-listReverse($list)
-```
+	```stylus
+	$list= ('apple' 18 'orange' 'cherry' 100%)
+	listReverse($list)
+	```
 
-**Result:**
+	**Result:**
 
-```css
-=> (100% 'cherry' 'orange' 18 'apple')
-```
+	```css
+	=> (100% 'cherry' 'orange' 18 'apple')
+	```
 
 </details>
 
@@ -43,20 +43,20 @@ Converts units dependently on `$body-size` and `$body-font-size`.
 - `$type`: string. Area of units to search. *Optional*. Default: `all`.
 
 <details>
-<summary><b>Example:</b></summary>
+	<summary><b>Example:</b></summary>
 
-```stylus
-.foo
-	font-size: convertUnit(24px, 'em');
-```
+	```stylus
+	.foo
+		font-size: convertUnit(24px, 'em');
+	```
 
-**Result:**
+	**Result:**
 
-```css
-.foo {
-	font-size: 1.5em;
-}
-```
+	```css
+	.foo {
+		font-size: 1.5em;
+	}
+	```
 
 </details>
 
@@ -73,21 +73,21 @@ Actual Stylus built-in `length` function works in a weird way with lists that co
 - `arguments`: list.
 
 <details>
-<summary><b>Example:</b></summary>
+	<summary><b>Example:</b></summary>
 
-```stylus
-$arr= ('foo')
-$arr2= ('foo' 'bar' 'baz')
-$arrLength= lengthList($arr)
-$arr2Length= lengthList($arr2)
-```
+	```stylus
+	$arr= ('foo')
+	$arr2= ('foo' 'bar' 'baz')
+	$arrLength= lengthList($arr)
+	$arr2Length= lengthList($arr2)
+	```
 
-**Result:**
+	**Result:**
 
-```css
-$arrLength => 1
-$arr2Length => 3
-```
+	```css
+	$arrLength => 1
+	$arr2Length => 3
+	```
 
 </details>
 
@@ -105,26 +105,26 @@ Converting units dependently on `$body-size` and `$body-font-size`.
 - `$symbol`: string. Symbol to replace any invalid character. *Optional*. Default: `'-'`.
 
 <details>
-<summary><b>Example:</b></summary>
+	<summary><b>Example:</b></summary>
 
-```stylus
-$select= '.foobar(?#)'
-.selector{sanitizeName($select)}custom
-	font-size: 1em;
-.{sanitizeName($select, '')}
-	font-size: 1em;
-```
+	```stylus
+	$select= '.foobar(?#)'
+	.selector{sanitizeName($select)}custom
+		font-size: 1em;
+	.{sanitizeName($select, '')}
+		font-size: 1em;
+	```
 
-**Result:**
+	**Result:**
 
-```css
-.selector-foobar----custom {
-	font-size: 1em;
-}
-.foobar {
-	font-size: 1em;
-}
-```
+	```css
+	.selector-foobar----custom {
+		font-size: 1em;
+	}
+	.foobar {
+		font-size: 1em;
+	}
+	```
 
 </details>
 
