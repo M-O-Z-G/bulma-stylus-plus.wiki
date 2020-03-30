@@ -21,23 +21,23 @@ Generate `@font-face` rules for external font.
 - `$local-font-name`: String or `false`.
 
 <details>
-	<summary><b>Example:</b></summary>
+<summary><b>Example:</b></summary>
 
-	```stylus
-	$font-path= "/assets/fonts/"
-	fontFace('Marxco Icons CS', 'marxco-icf', $version: 'random', $formats: svg ttf otf)
-	```
+```stylus
+$font-path= "/assets/fonts/"
+fontFace('Marxco Icons CS', 'marxco-icf', $version: 'random', $formats: svg ttf otf)
+```
 
-	**Result:**
+**Result:**
 
-	```css
-	@font-face {
-	  font-family: 'Marxco Icons CS';
-	  src: url("/assets/fonts/marxco-icf.otf?v=GsXSwHevzx") format("opentype"),
-		   url("/assets/fonts/marxco-icf.ttf?v=GsXSwHevzx") format("truetype"),
-		   url("/assets/fonts/marxco-icf.svg#Marxco Icons CS?v=GsXSwHevzx") format("svg");
-	}
-	```
+```css
+@font-face {
+  font-family: 'Marxco Icons CS';
+  src: url("/assets/fonts/marxco-icf.otf?v=GsXSwHevzx") format("opentype"),
+       url("/assets/fonts/marxco-icf.ttf?v=GsXSwHevzx") format("truetype"),
+       url("/assets/fonts/marxco-icf.svg#Marxco Icons CS?v=GsXSwHevzx") format("svg");
+}
+```
 
 </details>
 
