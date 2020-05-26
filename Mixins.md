@@ -32,13 +32,61 @@ fontFace('Marxco Icons CS', 'marxco-icf', $version: 'random', $formats: svg ttf 
 
 ```css
 @font-face {
-  font-family: 'Marxco Icons CS';
-  src: url("/assets/fonts/marxco-icf.otf?v=GsXSwHevzx") format("opentype"),
-       url("/assets/fonts/marxco-icf.ttf?v=GsXSwHevzx") format("truetype"),
-       url("/assets/fonts/marxco-icf.svg#Marxco Icons CS?v=GsXSwHevzx") format("svg");
+	font-family: 'Marxco Icons CS';
+	src: url("/assets/fonts/marxco-icf.otf?v=GsXSwHevzx") format("opentype"),
+		url("/assets/fonts/marxco-icf.ttf?v=GsXSwHevzx") format("truetype"),
+		url("/assets/fonts/marxco-icf.svg#Marxco Icons CS?v=GsXSwHevzx") format("svg");
 }
 ```
 
 </details>
 
 ---
+
+### `mediaQuery`
+
+Generate `@media` rules for external font.
+
+#### Signature
+
+`mediaQuery( $device[, $until, $orientation, $par, $custom])`
+
+- `$device`: Unit. Pixel screen width size.
+- `$until`: Boolean or Unit. If `true`, `$device` will be set as `max-width` instead `min-width`. If `unit`, additional `max-width` with `$until` will be set. *Optional*. Default: `false`.
+- `$orientation`: Literal or `false`. `landscape` or `portrait`. If `false`, orientation rule will not be set. *Optional*. Default: `false`.
+- `$par`: Float or `false`. If `false`,  `-webkit-device-pixel-ratio` rule will not be set.  *Optional*. Default: `false`.
+- `$custom`: String or `false`. Additional string will be set in the end of line *Optional*. Default: `false`.
+
+<details>
+<summary><b>Example:</b></summary>
+
+```stylus
+$tablet= 769px
+$desktop= 1024px
+.foo
+	+mediaQuery($tablet, $desktop)
+		color: green
+.foobar
+	+mediaQuery(convertUnit(7em, 'px') - 1px, true, portrait, 1.5)
+		color: green
+.foobarbaz
+	+mediaQuery(960px, false, $custom: 'print')
+		color: green
+```
+
+**Result:**
+
+```css
+@media screen and (min-width:769px) and (max-width:1023px) {
+	.foo { color:green; }
+}
+@media screen and (max-width: 111px), (-webkit-device-pixel-ratio: 1.5), (orientation: portrait) {
+	.foobar { color:green; }
+}
+@media screen and (min-width: 960px), print {
+	.foobarbaz { color:green; }
+}
+```
+
+</details>
+
