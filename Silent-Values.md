@@ -14,23 +14,22 @@
 | :-:        | :-:           |
 | subtitles  | false         |
 | titles     | false         |
-| typography | false         |
 ### colorful.
 
-| Name           | Default value |
-| :-:            | :-:           |
-| buttons        | false         |
-| file           | false         |
-| help           | false         |
-| helpers        | false         |
-| hero           | false         |
-| input-textarea | false         |
-| navbar         | false         |
-| notification   | false         |
-| panel          | false         |
-| progress       | false         |
-| select         | false         |
-| tags           | false         |
+|      Name      | Default value |
+| :------------: | :-----------: |
+|    buttons     |     false     |
+|      file      |     false     |
+|      help      |     false     |
+|      hero      |     false     |
+| input-textarea |     false     |
+|    message     |     false     |
+|     navbar     |     false     |
+|  notification  |     false     |
+|     panel      |     false     |
+|    progress    |     false     |
+|     select     |     false     |
+|      tags      |     false     |
 ### shades.
 
 | Name    | Default value |
@@ -43,7 +42,20 @@
 
 ### generic: `false`
 
-### helpers: `false`
+### helpers.
+
+| Name       | Default value |
+| ---------- | ------------- |
+| color      | false         |
+| shades     | false         |
+| flexbox    | false         |
+| float      | false         |
+| others     | false         |
+| overflow   | false         |
+| position   | false         |
+| spacing    | false         |
+| typography | false         |
+| visibility | false         |
 
 ### animation.
 
@@ -54,20 +66,21 @@
 
 ### elements.
 
-| Name         | Default value |
-| :-:          | :-:           |
-| box          | false         |
-| buttons      | false         |
-| container    | false         |
-| content      | false         |
-| icon         | false         |
-| image        | false         |
-| notification | false         |
-| other        | false         |
-| progress     | false         |
-| table        | false         |
-| tags         | false         |
-| titles       | false         |
+|     Name     | Default value |
+| :----------: | :-----------: |
+|    banner    |     false     |
+|     box      |     false     |
+|    button    |     false     |
+|  container   |     false     |
+|   content    |     false     |
+|     icon     |     false     |
+|    image     |     false     |
+| notification |     false     |
+|    other     |     false     |
+|   progress   |     false     |
+|    table     |     false     |
+|     tags     |     false     |
+|    titles    |     false     |
 ### form.
 
 | Name     | Default value |

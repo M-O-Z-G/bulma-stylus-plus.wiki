@@ -79,12 +79,54 @@ $desktop= 1024px
 ```css
 @media screen and (min-width:769px) and (max-width:1023px) {
 	.foo { color:green; }
-}
-@media screen and (max-width: 111px), (-webkit-device-pixel-ratio: 1.5), (orientation: portrait) {
+@media screen and (max-width: 111px) and (orientation: portrait), (-webkit-device-pixel-ratio: 1.5) {
 	.foobar { color:green; }
-}
 @media screen and (min-width: 960px), print {
 	.foobarbaz { color:green; }
+```
+
+</details>
+
+---
+
+### `selection`
+
+Generate `::selection` rule for selector or globally.
+
+#### Signature
+
+`selection( [$sc, $sbgc])`
+
+- `$sc`: Color. Font color of selected text. *Optional*. Default: `inherit`.
+- `$sbgc`: Color. Background color of selected text. *Optional*. Default: `inherit`.
+
+<details>
+<summary><b>Example:</b></summary>
+
+```stylus
+
+selection(mintcream, $turquoise)
+
+span
+	selection(white)
+
+.foobar
+	selection(null)
+```
+
+**Result:**
+
+```css
+::selection {
+	color: #f5fffa;
+	background: #00d1b2;
+}
+span::selection {
+	color: #fff;
+	background: inherit;
+}
+.foobar::selection {
+	background: inherit;
 }
 ```
 
