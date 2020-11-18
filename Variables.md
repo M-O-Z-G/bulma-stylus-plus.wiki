@@ -34,7 +34,7 @@
 | `$textarea-colors`                        | Object  | `$form-colors`                               |                                                              |
 | `$prefix`                                 | String  | `'bulma-'`                                   |                                                              |
 | `$prefix-vars`                            | String  | `$prefix`                                    | This variable copy behavior of `$prefix` from original Bulma.io 0.8.1 |
-| `$prefixed-selectors`                     | Boolean | `false`                                     | If `false` then `$prefix` is `''` for everything, but _CSS variables_. |
+| `$prefixed-selectors`                     | Boolean | `false`                                      | If `false` then `$prefix` is `''` for everything, but _CSS variables_. |
 | `$is-selector`                            | String  | `'.'+$prefix+'is-'`                          |                                                              |
 | `$is-modifier`                            | String  | `'.'+$prefix+'is-'`                          |                                                              |
 | `$are-selector`                           | String  | `'.'+$prefix+'are-'`                         |                                                              |
@@ -157,6 +157,7 @@
 | `$multiple-modifier`                      | String  | `$is-modifier+'multiple'`                    |                                                              |
 | `$selected-modifier`                      | String  | `$is-modifier+'selected'`                    |                                                              |
 | `$child-modifier`                         | String  | `$is-modifier+'child'`                       |                                                              |
+| `$redefined-default-colors`               | Boolean | `false`                                      | If `true`, `black`, `darkgray`, `darkgrey`, `gray`, `grey`, `orange`, `yellow`, `green`, `turquoise`, `cyan`, `blue` and `purple` will render colors of the same name (with `$` prefix) specified in Bulma.<br />**STYLUS ONLY!** |
 | `$parent-modifier`                        | String  | `$is-modifier+'parent'`                      |                                                              |
 | `$vertical-modifier`                      | String  | `$is-modifier+'vertical'`                    |                                                              |
 | `$fullwidth-modifier`                     | String  | `$is-modifier+'fullwidth'`                   |                                                              |
